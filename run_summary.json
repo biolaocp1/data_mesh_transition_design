@@ -1,0 +1,12 @@
+{
+  "architecture_model": "domain-owned products + centralized platform + federated governance",
+  "demo_domains": 3,
+  "demo_products": 3,
+  "ready_domains": [
+    "commerce"
+  ],
+  "blocked_domains": [
+    "customer"
+  ],
+  "tests_passed": 17
+}
